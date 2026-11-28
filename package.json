@@ -9,7 +9,8 @@
     "build:rules": "bash scripts/build-rules-wasm.sh",
     "build": "npm run check && npm run build:client && npm run build:worker",
     "dev": "wrangler dev --port 3000 --ip 0.0.0.0 --local",
-    "build:game": "bash scripts/build-game.sh"
+    "build:game": "bash scripts/build-game.sh",
+    "deploy": "npm run build && wrangler deploy"
   },
   "devDependencies": {
     "esbuild": "^0.28.2",
