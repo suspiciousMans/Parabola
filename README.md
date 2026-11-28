@@ -117,6 +117,10 @@ npm run dev            # wrangler dev --local on http://localhost:3000 (D1 is em
 Open it in two tabs (each tab is its own player): create a room in one, join with the code in the other,
 add bots if you want, start. `?classic=1` on the page shows the plain HTML board instead of the 3D one.
 
+Deploy: `npx wrangler login` once, then `npm run deploy` (build + `wrangler deploy`). Live at
+https://parabola.james-lerch1123.workers.dev; rooms live in the `parabola` D1 database, whose table is
+created on the first request.
+
 After changing the game, rebuild the 3D board and commit the result, so deploys
 don't need Rust: `npm run build:game` finds emsdk via `EMSDK`, `$HOME/emsdk` or `/opt/emsdk`, so no PATH
 setup is needed. After changing the rules run `rules/regen.sh` and
